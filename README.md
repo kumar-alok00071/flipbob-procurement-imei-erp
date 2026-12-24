@@ -2,7 +2,7 @@
 
 **Category:** Supply Chain & Inventory SaaS  
 **Visibility:** Public Project Showcase (Documentation Only)  
-**Maintainer:** Alok Kumar · [github.com/kumaralok00071-bit](https://github.com/kumaralok00071-bit)
+**Maintainer:** Alok Kumar · [github.com/kumar-alok00071](https://github.com/kumar-alok00071)
 
 ---
 
