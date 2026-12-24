@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+*.sql
+*.sqlite
+*.zip
+*.tar.gz
+*.pem
+*.key
+*.pfx
+*.log
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
